@@ -113,7 +113,7 @@ for cohort = 1:num_cohorts
     end
 end
 
-xlabel(numsimplot, 't (days)','FontSize',fs+2)
+xlabel(numsimplot, 'Time (days)','FontSize',fs+2)
 ylabel(numsimplot, 'Total tumor (mm^3)','FontSize',fs+2)
 set(gcf,'Position',[0 300 1000 540],'PaperPositionMode','auto');
 title(numsimplot,'Closest virtual mouse to each experimental mouse','FontWeight', 'bold','FontSize',fs+2)
