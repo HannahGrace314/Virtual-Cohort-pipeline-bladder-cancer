@@ -1,6 +1,6 @@
 %% Short Summary of Bladder Cancer Data 
-% Original Source: Anderson et al. (2026) - "A virtual cohort framework
-% with applications to adoptive cell therapy in bladder cancer"
+% Original Source: Anderson et al. (2026) - "A structural identifiability-guided
+% virtual cohort framework: An application to adoptive cell therapy in bladder cancer"
 
 % Description: Bladder cancer data for the 4 experimental treatment cohorts 
 % (untreated, Gem, OT-1, Gem+OT-1) includes:
