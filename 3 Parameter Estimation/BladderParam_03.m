@@ -1,6 +1,6 @@
 %% Parameters for Bladder Cancer Model
-% Original Source: Anderson et al. (2026) - "A virtual cohort framework
-% with applications to adoptive cell therapy in bladder cancer"
+% Original Source: Anderson et al. (2026) - "A structural identifiability-guided
+% virtual cohort framework: An application to adoptive cell therapy in bladder cancer"
 
 % Description: Parameter set, ranges, and labels for bladder cancer model.
     
