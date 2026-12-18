@@ -1,8 +1,8 @@
 %% Practical Identifiability with Profile Likelihoods
 % Original Source: Marisa Eisenberg (marisae@umich.edu) 
 % Modified to evaluate parameters over multiple experimental cohorts for 
-% Anderson et al. (2026) -- "A virtual cohort framework with applications 
-% to adoptive cell therapy in bladder cancer"
+% Anderson et al. (2026) -- "A structural identifiability-guided virtual 
+% cohort framework: An application to adoptive cell therapy in bladder cancer"
 
 % Description: Produces profile likelihoods for chosen parameters
 % (chooseparam) based on ultrasound data from multiple experimental
