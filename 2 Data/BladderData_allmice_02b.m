@@ -1,6 +1,6 @@
 %% Bladder Cancer Data for all mice
-% Original Source: Anderson et al. (2026) - "A virtual cohort framework
-% with applications to adoptive cell therapy in bladder cancer"
+% Original Source: Anderson et al. (2026) - "A structural identifiability-guided 
+% virtual cohort framework: An application to adoptive cell therapy in bladder cancer"
 
 % Description: Ultrasound data over time for each of the 55 experimental 
 % mice from 4 experimental cohorts: untreated, Gem, OT-1, Gem+OT-1.
