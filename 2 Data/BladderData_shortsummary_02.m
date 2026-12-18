@@ -20,14 +20,14 @@ exceltitle = ["cancer percent (C = tumor-T-M)","treatment T cell percent","treat
 
 % Ultrasound data (mm^3) modified by Histology and Flow for each cell type
 for celltype = 1:3
-    celltype_meandata(:,:,celltype) = table2array(readtable('/Users/4481924/Documents/TIL_ODE/Code/TIL_ODE_VC_GitHub/histology_flow_modified_ultrasound_data.xlsx','Sheet',exceltitle(celltype),'Range','B48:E52'));
-    celltype_stddata(:,:,celltype) = table2array(readtable('/Users/4481924/Documents/TIL_ODE/Code/TIL_ODE_VC_GitHub/histology_flow_modified_ultrasound_data.xlsx','Sheet',exceltitle(celltype),'Range','B59:E63'));
+    celltype_meandata(:,:,celltype) = table2array(readtable('histology_flow_modified_ultrasound_data.xlsx','Sheet',exceltitle(celltype),'Range','B48:E52'));
+    celltype_stddata(:,:,celltype) = table2array(readtable('histology_flow_modified_ultrasound_data.xlsx','Sheet',exceltitle(celltype),'Range','B59:E63'));
     % untreated, gem mono, ot1 mono, gem+ot1 combo--each have a column for the 5 time points
 end
 
 % Ultrasound data (mm^3)
-ultrasound_meandata = table2array(readtable('/Users/4481924/Documents/TIL_ODE/Code/TIL_ODE_VC_GitHub/histology_flow_modified_ultrasound_data.xlsx','Sheet',exceltitle(1),'Range','B26:E30'));
-ultrasound_stddata = table2array(readtable('/Users/4481924/Documents/TIL_ODE/Code/TIL_ODE_VC_GitHub/histology_flow_modified_ultrasound_data.xlsx','Sheet',exceltitle(1),'Range','B37:E41'));
+ultrasound_meandata = table2array(readtable('histology_flow_modified_ultrasound_data.xlsx','Sheet',exceltitle(1),'Range','B26:E30'));
+ultrasound_stddata = table2array(readtable('histology_flow_modified_ultrasound_data.xlsx','Sheet',exceltitle(1),'Range','B37:E41'));
 % untreated, gem mono, ot1 mono, gem+ot1 combo--each have a column for the 5 time points
 
 
