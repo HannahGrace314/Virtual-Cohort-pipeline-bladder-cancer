@@ -1,6 +1,6 @@
 %% Virtual cohort sampling - accept or reject method
-% Original Source: Anderson et al. (2026) - "A virtual cohort framework
-% with applications to adoptive cell therapy in bladder cancer"
+% Original Source: Anderson et al. (2026) - "A structural identifiability-guided
+% virtual cohort framework: An application to adoptive cell therapy in bladder cancer"
 
 % Description: Choose which parameters to vary for LHS sampling using
 % chooseparam and then code generates n sample subjects as well as n 
