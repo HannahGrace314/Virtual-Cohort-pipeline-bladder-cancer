@@ -1,6 +1,6 @@
 %% Numerical simulation of best fit
-% Original Source: Anderson et al. (2026) - "A virtual cohort framework
-% with applications to adoptive cell therapy in bladder cancer"
+% Original Source: Anderson et al. (2026) - "A structural identifiability-guided
+% virtual cohort framework: An application to adoptive cell therapy in bladder cancer"
 
 % Description: Figure code to plot the bladder cancer model's best fit 
 % compared to ultrasounds and histology/flow-modified ultrasound data. 
