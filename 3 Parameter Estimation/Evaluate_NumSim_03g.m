@@ -1,6 +1,6 @@
 %% ODE evaluation function 
-% Original Source: Anderson et al. (2026) - "A virtual cohort framework
-% with applications to adoptive cell therapy in bladder cancer"
+% Original Source: Anderson et al. (2026) - "A structural identifiability-guided
+% virtual cohort framework: An application to adoptive cell therapy in bladder cancer"
 
 % Description: Simulates the bladder cancer model (BCFunc) with a
 % gemcitabine dose at day 10 and an OT-1 dose at day 14.
