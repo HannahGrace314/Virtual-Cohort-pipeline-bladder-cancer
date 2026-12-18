@@ -1,7 +1,8 @@
 %% Profile Likelihood Generator 
 % Original Source: Marisa Eisenberg (marisae@umich.edu)
 % Modified for Bladder Cancer Model in Anderson et al. (2026) --
-% "A virtual cohort framework with applications to adoptive cell therapy in bladder cancer"
+% "A structural identifiability-guided virtual cohort framework:
+% An application to adoptive cell therapy in bladder cancer"
 
 function profile = ProfLike_04c(params,profindex,costfun,factor,numpoints)
 % Definitions
