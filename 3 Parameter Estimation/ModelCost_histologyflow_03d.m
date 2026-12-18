@@ -1,6 +1,6 @@
 %% Relative Error Cost Function for model compared to histology/flow data
-% Original Source: Anderson et al. (2026) - "A virtual cohort framework
-% with applications to adoptive cell therapy in bladder cancer"
+% Original Source: Anderson et al. (2026) - "A structural identifiability-guided
+% virtual cohort framework: An application to adoptive cell therapy in bladder cancer"
 
 % Description: Function to calculate relative error of the bladder cancer 
 % model compared to histology and flow cytometry data.
