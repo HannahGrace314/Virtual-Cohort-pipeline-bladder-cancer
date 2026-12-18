@@ -1,6 +1,6 @@
 %% Parameter fitting 
-% Original Source: Anderson et al. (2026) - "A virtual cohort framework
-% with applications to adoptive cell therapy in bladder cancer"
+% Original Source: Anderson et al. (2026) - "A structural identifiability-guided
+% virtual cohort framework: An application to adoptive cell therapy in bladder cancer"
 
 % Description: Fits parameters hiearchically two cohorts at a time
 % depending on if the chosen_cohort is gem-treated (gem and gem+ot1 cohorts)
