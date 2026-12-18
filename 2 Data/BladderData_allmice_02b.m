@@ -10,7 +10,7 @@
 
 % All ultrasound data
 Timedata = [6; 9; 13; 16; 20];
-ultrasound_alldata = table2array(readtable('/Users/4481924/Documents/TIL_ODE/Code/TIL_ODE_VC_GitHub/ultrasound_data.xlsx','Sheet','data','Range','B2:BI7'))';
+ultrasound_alldata = table2array(readtable('ultrasound_data.xlsx','Sheet','data','Range','B2:BI7'))';
 % untreated, gem mono, ot1 mono, gem+ot1 combo--each have 15 columns of 5 time points
 
 % when tumor volume hits 250, that is not an actual data point--they sacked the mouse
