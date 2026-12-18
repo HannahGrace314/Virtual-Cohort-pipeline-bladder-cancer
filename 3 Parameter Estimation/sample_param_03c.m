@@ -1,6 +1,6 @@
 %% Latin Hypercube Sampling (LHS) for Parameters
-% Original Source: Anderson et al. (2026) - "A virtual cohort framework
-% with applications to adoptive cell therapy in bladder cancer"
+% Original Source: Anderson et al. (2026) - "A structural identifiability-guided
+% virtual cohort framework: An application to adoptive cell therapy in bladder cancer"
 
 % Uses: chooseparam, param, n, and mpr from whatever code is calling this
 % script (ParamFitting_03b.m and VirtualCohort_sampling_06.m)
