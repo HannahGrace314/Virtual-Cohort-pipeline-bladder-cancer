@@ -1,6 +1,6 @@
 %% ODE Model of bladder cancer dynamics including treatment with gemcitabine
-% Original Source: Anderson et al. (2026) - "A virtual cohort framework
-% with applications to adoptive cell therapy in bladder cancer"
+% Original Source: Anderson et al. (2026) - "A structural identifiability-guided
+% virtual cohort framework: An application to adoptive cell therapy in bladder cancer"
 
 function dxdt = BladderFunc_01(t,x,p)
 
