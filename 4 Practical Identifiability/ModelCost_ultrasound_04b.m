@@ -1,6 +1,6 @@
 %% Least Squares Error Cost Function for model compared to ultrasound data
-% Original Source: Anderson et al. (2026) - "A virtual cohort framework
-% with applications to adoptive cell therapy in bladder cancer"
+% Original Source: Anderson et al. (2026) - "A structural identifiability-guided
+% virtual cohort framework: An application to adoptive cell therapy in bladder cancer"
 
 % Description: Calculates the least squares error of the total tumor volume 
 % computed by the model versus the ultrasound data. Used in computing 
