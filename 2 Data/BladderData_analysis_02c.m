@@ -126,11 +126,11 @@ max_stds = max(ceil(max(A,B)./stddata),[],'all');
 %% Load and organize histology data based on treatment cohort
 
 % Load data 
-excelpercentdata = table2array(readtable('/Users/4481924/Documents/TIL_ODE/Code/TIL_ODE_VC_GitHub/histology_flow_data.xlsx','Sheet','collective data histology','Range','B3:J6'));
+excelpercentdata = table2array(readtable('histology_flow_data.xlsx','Sheet','collective data histology','Range','B3:J6'));
 
-percentdata_day17 = table2array(readtable('/Users/4481924/Documents/TIL_ODE/Code/TIL_ODE_VC_GitHub/histology_flow_data.xlsx','Sheet','day 17','Range','F3:H14'));
+percentdata_day17 = table2array(readtable('histology_flow_data.xlsx','Sheet','day 17','Range','F3:H14'));
 
-percentdata_day23 = table2array(readtable('/Users/4481924/Documents/TIL_ODE/Code/TIL_ODE_VC_GitHub/histology_flow_data.xlsx','Sheet','day 23','Range','F3:H14'));
+percentdata_day23 = table2array(readtable('histology_flow_data.xlsx','Sheet','day 23','Range','F3:H14'));
 
 % Organize data (percent data in mean_histologydata and all_histologydata out of 1 (instead of 100))
 percenttimedata = [0;17;23];
@@ -207,7 +207,7 @@ sgtitle('Percentage of MDSCs and T cells in Tumor from Histology','FontWeight','
 
 %% Straight line interpolation based on T cell and MDSC histology and flow data 
 flowdata = nan(1,3); % cancer, T cells, MDSCs - ratio of (gem treated / untreated) at day 14
-flowdata(2:3) = table2array(readtable('/Users/4481924/Documents/TIL_ODE/Code/TIL_ODE_VC_GitHub/histology_flow_data.xlsx','Sheet','day 14','Range','B7:C7'));
+flowdata(2:3) = table2array(readtable('histology_flow_data.xlsx','Sheet','day 14','Range','B7:C7'));
 flow_data_time = 14;
 treat_days = [10;14];
 wantedtimes = sort(unique([Timedata;percenttimedata;treat_days;flow_data_time]));
